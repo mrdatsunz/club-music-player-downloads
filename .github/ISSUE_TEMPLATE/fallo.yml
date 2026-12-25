@@ -1,0 +1,34 @@
+name: Reportar un fallo
+description: Cuéntanos qué ha fallado en Aurora y cómo reproducirlo.
+title: "[Fallo] "
+body:
+  - type: markdown
+    attributes:
+      value: Si adjuntas un diagnóstico o captura, oculta antes tus datos personales y de sesión.
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Aurora
+      placeholder: 0.7.50
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Modelo del teléfono y versión de Android
+      placeholder: POCO X7 Pro con Android 16
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      description: Indica desde qué pantalla empezaste y qué hiciste.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Qué pasó y qué esperabas que pasara
+    validations:
+      required: true
