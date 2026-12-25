@@ -1,0 +1,17 @@
+name: Sugerir una mejora
+description: Propón un cambio para Aurora.
+title: "[Mejora] "
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Qué intentas hacer
+      description: Describe en qué pantalla o situación te ayudaría el cambio.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Qué cambiarías
+    validations:
+      required: true
