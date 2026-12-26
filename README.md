@@ -1,27 +1,46 @@
 # CLUB Music Player
 
-**Aurora ahora es CLUB.** Reproductor para Android con tu música, listas, Canvas, sesiones y directos.
+**Tu música, tus listas, sesiones y directos en un reproductor para Android.** Antes Aurora Music Player.
 
-[**Descargar para Android**](https://github.com/mrdatsunz/club-music-player-downloads/releases/latest) · [Guía de instalación](INSTALACION.md) · [Reportar un fallo o sugerir una mejora](https://github.com/mrdatsunz/club-music-player-downloads/issues/new/choose)
+[**Descargar CLUB para Android**](https://github.com/mrdatsunz/club-music-player-downloads/releases/latest) · [Guía de instalación](INSTALACION.md) · [Demo de 15 segundos](Club-demo-15s.mp4)
 
-## Actualizar desde Aurora
+## Qué puedes hacer con CLUB
 
-Si ya usas Aurora, instala el APK de CLUB sobre tu instalación actual. La actualización conserva tus listas, favoritos, historial y ajustes. CLUB requiere Android 8 o posterior.
+| Función | Qué encontrarás |
+| --- | --- |
+| **Audio, Canvas y Vídeo** | Escucha en segundo plano, usa un fondo Canvas o abre el videoclip desde el mismo reproductor. |
+| **Sesiones y LIVE** | Explora sets completos, busca sesiones por artista, guárdalas en listas y consulta directos y programación cuando esté disponible. |
+| **Tu biblioteca** | Guarda listas, favoritos e historial en el dispositivo. Ordena tus listas alfabéticamente o a mano y cambia entre lista y cuadrícula. |
+| **Recomendaciones y cola** | Descubre música a partir de tus gustos y vuelve a un tema anterior desde «A continuación». |
+| **A tu manera** | Personaliza el tema y el color, ajusta el sonido con el ecualizador y controla la reproducción desde el widget. |
 
-## El reproductor
+## Así se ve CLUB
 
-Cambia entre Audio, Canvas y Vídeo desde la misma pantalla. En **A continuación** tienes toda la cola, incluidos los temas anteriores. La sección **Club** reúne sesiones y directos.
+<table>
+  <tr>
+    <th>Inicio</th>
+    <th>Reproductor</th>
+    <th>Sesiones</th>
+  </tr>
+  <tr>
+    <td><img src="inicio.png" width="245" alt="Inicio de CLUB con biblioteca y recomendaciones"></td>
+    <td><img src="reproductor.png" width="245" alt="Reproductor de CLUB con Audio, Canvas y Vídeo"></td>
+    <td><img src="club.png" width="245" alt="Pantalla de sesiones de DJ de CLUB"></td>
+  </tr>
+</table>
 
-| Inicio | Cola de reproducción |
-| :---: | :---: |
-| <img src="inicio.png" width="270" alt="Inicio con recomendaciones"> | <img src="cola.png" width="270" alt="Cola de reproducción"> |
+[Cola de reproducción](cola.png) · [Mis listas](listas.png)
 
-![Sesiones y guía de directos](club.png)
+Capturas de CLUB 0.7.52 con una biblioteca de demostración.
 
-Las capturas y la [demo de 15 segundos](Aurora-demo-15s.mp4) muestran la interfaz cuando todavía se llamaba Aurora.
+## Instalar o actualizar
+
+Necesitas **Android 8 o posterior**. En la última versión de GitHub, abre **Assets** y descarga el archivo `.apk`. Si ya tienes Aurora, abre el APK y pulsa **Actualizar** para mantener tus listas y ajustes. También puedes buscar la actualización dentro de la app. [Guía de instalación y verificación](INSTALACION.md)
+
+## Ayúdanos a mejorar
+
+Cuéntanos qué te funciona, qué cambiarías o cómo podemos reproducir un fallo. Si compartes capturas o diagnósticos, retira primero tus datos personales. [Reportar un fallo o sugerir una mejora](https://github.com/mrdatsunz/club-music-player-downloads/issues/new/choose)
 
 ## English
 
-**CLUB, formerly Aurora, is an Android music player with audio, video, Canvas, DJ sets and live streams.** If you already use Aurora, install the update over your existing app to keep your library and settings.
-
-[Download for Android](https://github.com/mrdatsunz/club-music-player-downloads/releases/latest)
+**CLUB is an Android music player with Audio, Canvas and Video modes, personal playlists, DJ sets and live streams.** If you already use Aurora, install the update over your existing app to keep your library and settings. [Download CLUB](https://github.com/mrdatsunz/club-music-player-downloads/releases/latest)

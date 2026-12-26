@@ -1,17 +1,19 @@
-# Instalar y actualizar Aurora en Android
+# Instalar CLUB en Android
 
-Aurora requiere **Android 8 o posterior**. El canal oficial reúne la versión actual, el historial y las sumas de comprobación. [Descargas de Aurora](https://aurora-music-descargas.versatilebeam.chatgpt.site/)
+CLUB requiere **Android 8 o posterior**. [Descargar la última versión](https://github.com/mrdatsunz/club-music-player-downloads/releases/latest)
 
 ## Primera instalación
 
-1. En el teléfono, abre [la última versión en GitHub](https://github.com/mrdatsunz/aurora-music-player-downloads/releases/latest) y pulsa el archivo **.apk** en **Assets**.
-2. Abre el archivo descargado. Si Android te pide autorizar la instalación desde el navegador o gestor de archivos, concede el permiso a esa aplicación para poder continuar.
-3. Pulsa **Instalar**. Cuando termine, abre Aurora.
+1. Abre la última versión de CLUB en el móvil.
+2. En **Assets**, descarga el archivo `Club-<versión>.apk`.
+3. Abre el APK. Si Android lo pide, permite que el navegador o el gestor de archivos instale esta aplicación. Pulsa **Instalar**.
 
-## Actualización
+## Actualizar Aurora o CLUB
 
-En Aurora, abre **Ajustes → Descargas y actualizaciones** y sigue las indicaciones. También puedes descargar el APK oficial e instalarlo sobre tu versión actual. Si Android indica que el paquete entra en conflicto con el instalado, comprueba el origen de ambas versiones antes de desinstalar Aurora. La opción **Ajustes → Biblioteca y almacenamiento → Exportar biblioteca** permite guardar una copia de tu biblioteca.
+Abre el APK y pulsa **Actualizar** para conservar listas, favoritos, historial y ajustes. También puedes buscar la nueva versión desde **Ajustes → Descargas y actualizaciones**. [Canal oficial de actualizaciones](https://aurora-music-descargas.versatilebeam.chatgpt.site/)
 
-## Comprobar el archivo
+Si Android avisa de un conflicto con la aplicación instalada, verifica que ambos instaladores proceden de una fuente oficial antes de desinstalar. Puedes guardar una copia desde **Ajustes → Biblioteca y Conexiones → Biblioteca y almacenamiento → Exportar biblioteca**.
 
-Compara el SHA-256 de tu APK con la suma de su versión en el canal oficial. En PowerShell puedes usar `Get-FileHash .\Aurora-0.7.50.apk -Algorithm SHA256`. En Linux o macOS puedes usar `shasum -a 256 Aurora-0.7.50.apk` si tienes ese comando instalado. [Sumas oficiales](https://aurora-music-descargas.versatilebeam.chatgpt.site/checksums.txt)
+## Verificar el APK
+
+GitHub muestra la suma SHA-256 junto al APK de cada versión. Comprueba el archivo con `Get-FileHash .\Club-0.7.52.apk -Algorithm SHA256` en PowerShell o con `shasum -a 256 Club-0.7.52.apk` en macOS o Linux. Ajusta el nombre del archivo a la versión que descargaste. [Ver las versiones y sus sumas](https://github.com/mrdatsunz/club-music-player-downloads/releases)
