@@ -1,6 +1,6 @@
-# CLUB Music Player
+# CLUB
 
-**Tu música, tus listas, sesiones y directos en un reproductor para Android.** Antes Aurora Music Player.
+**Tu música, tus listas, sesiones y directos en un reproductor para Android.**
 
 [**Descargar CLUB para Android**](https://github.com/mrdatsunz/club-music-player-downloads/releases/latest) · [Guía de instalación](INSTALACION.md) · [Demo de 15 segundos](Club-demo-15s.mp4)
 
